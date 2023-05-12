@@ -1,3 +1,3 @@
 |sl.no|Constraints|
 |-----|-----------|
-|1|
+|1|Machine should be less waighted|
