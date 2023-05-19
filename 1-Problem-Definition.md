@@ -41,6 +41,11 @@ Toy company is in need of an innovation toy for children to be made, which invol
 |4|Machine should be user-friendly|
 
 
+### PROBLEM DEFINATION 1.1-
+Design a semi-automatic launching toy ,which is able to move and hit the target and it should be portable and user friendly.
+
+
+
 ### 1.4 IDENTIFY CONTRAINTS-
 |sl.no|Constraints|
 |-----|-----------|
@@ -56,7 +61,10 @@ Toy company is in need of an innovation toy for children to be made, which invol
 |10|Machine should launch at least 5 balls per minute| 
 
 PROBLEM DEFINATION VERSION 1.2-
-Design a semi-automatic launching toy ,which is able to move and hit the target and it should be portable and user friendly.
+Design a semi-automatic launching toy which is able to move and hit. the target our commands , it should be portable and user friendly.machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width. should be able to launch and hit the target atleast 8 times. and budget to build the toy should not exceed Rs4000. and it should work for 2hrs continuosly.  
+
+
+
 
 
 ### 1.5 ESTABLISH FUNCTIONS-
@@ -70,8 +78,6 @@ Design a semi-automatic launching toy ,which is able to move and hit the target 
 |6    |Speed of movement|
 
 ### PROBLEM DEFINATION VERSION 1.3-
-Design a semi-automatic launching toy which is able to move and hit. the target our commands , it should be portable and user friendly.machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width. should be able to launch and hit the target atleast 8 times. and budget to build the toy should not exceed Rs4000. and it should work for 2hrs continuosly.  
-
-
+Design a semi-automatic launching toy, which is able to move and hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 5 times ,budget to build should not exceed Rs/- 4000 and it should work for 3hours continously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
 
 
