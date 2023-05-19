@@ -28,11 +28,11 @@
 ## Task justification:
 | Design No. | Objective | Score Allocated | Justification for the score |
 |------------|-----------|-----------------|-----------------------------|
-|1.|Safety|9|As it  have some  safety features|
-| |Ease of use|0|It can not give the instruction properly as we use it|
+|1.|Safety|9|As it  have some  safety features while playing|
+| |Ease of use|0|It can not give the instruction properly as we play with it|
 | |Installation|-1|Its not easier to install|
-| |Space|-4|It will take less space as it as compared to others|
-| |Cost|0|  it is costlier comparatively to others |
+| |Space|-4|It will take less space as it as compared to other toy|
+| |Cost|0|  it is costlier comparatively to other toy |
 |||||
 |2.|Safety|datum|-|
 | |Easy of use| datum|-|
@@ -41,13 +41,13 @@
 | |Cost| datum|-|
 |||||
 |3.|Safety|9| it is more safe to use compared to others|
-| |Ease of use|5|It becomes ease to use  and it does not give the instruction as of how to use it|
+| |Ease of use|5|It becomes ease to play and it does not give the instruction as of how to play with it|
 | |Installation|-1|Its difficult to install it|
 | |Space|4|As it takes more space which become difficult to move|
 | |Cost|0|Its somewhat difficult to install so its cost is more|
 |||||
 |4.|Safety|18|Its more safe to play for the children|
-| |Ease of use|5|Its easy to use as it gives instruction to use|
+| |Ease of use|5|Its easy to play as it gives instruction to play with it|
 | |Installation|0|Its comparatively a bit difficult to install|
 | |Space|4|It utilizes some less space|
-| |Cost|3|As it consist of different features its somewhat costlier than others|
+| |Cost|3|As it consist of different features its somewhat costlier than other toy|
