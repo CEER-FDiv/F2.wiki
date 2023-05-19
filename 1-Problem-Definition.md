@@ -62,7 +62,7 @@ Design a semi-automatic launching toy ,which is able to move and hit the target 
 
 PROBLEM DEFINATION VERSION 1.2-
 
-Design a semi-automatic launching toy which is able to move and hit. the target our commands , it should be portable and user friendly.machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width. should be able to launch and hit the target atleast 8 times. and budget to build the toy should not exceed Rs4000. and it should work for 2hrs continuosly.  
+Design a semi-automatic launching toy which is able to move and hit. the target our commands , it should be portable and user friendly.machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width. should be able to launch and hit the target atleast 6 times. and budget to build the toy should not exceed Rs4000. and it should work for 2hrs continuously.  
 
 
 
