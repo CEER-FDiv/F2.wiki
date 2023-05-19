@@ -14,6 +14,11 @@
 
 ## Concept selected: BRIMSTONE (Target hitter)
 ## Outer look:
+![2222](https://github.com/CEER-FDiv/F2/assets/131382980/d3ec59bd-8bd8-47c3-ac82-b60d2baccf94)
+![outlook](https://github.com/CEER-FDiv/F2/assets/131382980/783013d7-5653-4081-a961-f5272a21c65c)
+
+
+
 
 
 
