@@ -28,11 +28,11 @@
 ## Task justification:
 | Design No. | Objective | Score Allocated | Justification for the score |
 |------------|-----------|-----------------|-----------------------------|
-|1.|Safety|9|As it does not have any safety features|
-| |Ease of use|0|It does not give the instruction as of how to use it|
-| |Installation|-1|Its easier to install|
-| |Space|-4|It will take less space as it consists of only a normal chair|
-| |Cost|0|As its comparatively less costly|
+|1.|Safety|9|As it  have some  safety features|
+| |Ease of use|0|It can not give the instruction properly as we use it|
+| |Installation|-1|Its not easier to install|
+| |Space|-4|It will take less space as it as compared to others|
+| |Cost|0|  it is costlier comparatively to others |
 |||||
 |2.|Safety|datum|-|
 | |Easy of use| datum|-|
@@ -40,14 +40,14 @@
 | |Space| datum|-|
 | |Cost| datum|-|
 |||||
-|3.|Safety|9| It's not safe as its attached to the hand grill|
-| |Ease of use|5|It becomes difficult to use the stairs and it does not give the instruction as of how to use it|
-| |Installation|-1|Its difficult to install on the hand grill|
-| |Space|4|As it takes more space the stair become difficult to use|
-| |Cost|0|Its difficult to install so its cost is more|
+|3.|Safety|9| it is more safe to use compared to others|
+| |Ease of use|5|It becomes ease to use  and it does not give the instruction as of how to use it|
+| |Installation|-1|Its difficult to install it|
+| |Space|4|As it takes more space which become difficult to move|
+| |Cost|0|Its somewhat difficult to install so its cost is more|
 |||||
-|4.|Safety|18|Its more safer than the others for old-aged and handicap|
+|4.|Safety|18|Its more safe to play for the children|
 | |Ease of use|5|Its easy to use as it gives instruction to use|
 | |Installation|0|Its comparatively a bit difficult to install|
-| |Space|4|It utilizes less space|
-| |Cost|3|As it consist of different features its more costlier than others|
+| |Space|4|It utilizes some less space|
+| |Cost|3|As it consist of different features its somewhat costlier than others|
