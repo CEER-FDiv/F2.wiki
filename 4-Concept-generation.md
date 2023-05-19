@@ -53,26 +53,26 @@
 | |Cost|3|As it consist of different features its somewhat costlier than other toy|
 
 ## Interaction details
-|User settlement instructional unit| Process indicator unit| Lifting unit|
+|Ball handling unit|launching unit| bot unit|
 |----------------------------------|-----------------------|-------------|
-|Spatial|--|✅|
-|Data|✅|✅|
-|Material|--|--|
-|Energy|✅|✅|
-
-|Process indicator unit| User settlement instructional unit | Lifting unit|
-|----------------------|------------------------------------|-------------|
-|Spatial|--|✅|
-|Data|✅|✅|
-|Material|--|--|
-|Energy|✅|✅|
-
-|Lifting unit | User settlement instructional unit | Process indicator unit |
-|-------------|------------------------------------|------------------------|
 |Spatial|✅|✅|
 |Data|✅|✅|
-|Material|--|--|
-|Energy|✅|✅|
+|Material|✅|--|
+
+
+|launching unit| Bot unit |Remote controlling unit|
+|----------------------|------------------------------------|-------------|
+|Spatial|✅|✅|
+|Data|✅|✅|
+|Material|--|✅|
+
+
+|Bot unit | Remote controlling  unit | Ball Handling unit |
+|-------------|------------------------------------|------------------------|
+|Spatial|✅|✅|
+|Data|✅|--|
+|Material|✅|--|
+
   
 
 
