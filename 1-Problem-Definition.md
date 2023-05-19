@@ -29,15 +29,15 @@ Toy company is in need of an innovation toy for children to be made, which invol
 |2    |No of operation|The machine should work fine for atleast 8-10 attempts|
 |3    |cost|Machine should be built with minimum budget|
 |4    |No of balls to be thrown|The machine should throw 5-6 balls per minute|
-|5    |Materials to be used|Materilas used to build,must be non toxic and light weight|
+|5    |Materials to be used| Materilas used to build, must be non toxic and light weight|
 
 
 ### 1.3 IDENTIFYING CLIENTS OBJECTIVE-
-|sl.no|Objectives|
+|sl.no |Objectives|
 |-----|----------|
 |1|Machine should be semi-automatic|
 |2|Machine should be portable|
-|3|Machine should be econamical|
+|3|Machine should be economical|
 |4|Machine should be user-friendly|
 
 
@@ -47,7 +47,7 @@ Design a semi-automatic launching toy ,which is able to move and hit the target 
 
 
 ### 1.4 IDENTIFY CONTRAINTS-
-|sl.no|Constraints|
+|sl.no| Constraints|
 |-----|-----------|
 |1|Machine should be less weighted|
 |2|Machine Should be less than 4kg|
@@ -69,16 +69,16 @@ Design a semi-automatic launching toy which is able to move and hit. the target 
 
 
 ### 1.5 ESTABLISH FUNCTIONS-
-|Sl.No|Functions from user perspective|Function from designer perspective|
+|Sl.No| Functions from user perspective| Function from designer perspective|
 |-----|-------------------------------|----------------------------------|
-|1    |Ball launching mechanism|Ball launching mechanism|
-|2    |Movement of toy|Movement of toy|
-|3    |Remote controlling|Remote controlling|
+|1    |Ball launching mechanism| Ball launching mechanism|
+|2    |Movement of toy| Movement of toy|
+|3    |Remote controlling| Remote controlling|
 |4    |Indicator|
 |5    |Rotation of launcher mechanism|
 |6    |Speed of movement|
 
 ### PROBLEM DEFINATION VERSION 1.3-
-Design a semi-automatic launching toy, which is able to move and hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 5 times ,budget to build should not exceed Rs/- 4000 and it should work for 3hours continously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
+Design a semi-automatic launching toy, which is able to move and hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 6 times ,budget to build should not exceed Rs/- 4000 and it should work for 3hours continuously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
 
 
