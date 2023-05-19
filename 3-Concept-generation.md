@@ -51,3 +51,31 @@
 | |Installation|0|Its comparatively a bit difficult to install|
 | |Space|4|It utilizes some less space|
 | |Cost|3|As it consist of different features its somewhat costlier than other toy|
+
+## Interaction details
+|User settlement instructional unit| Process indicator unit| Lifting unit|
+|----------------------------------|-----------------------|-------------|
+|Spatial|--|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
+
+|Process indicator unit| User settlement instructional unit | Lifting unit|
+|----------------------|------------------------------------|-------------|
+|Spatial|--|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
+
+|Lifting unit | User settlement instructional unit | Process indicator unit |
+|-------------|------------------------------------|------------------------|
+|Spatial|✅|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
+  
+
+
+
+
+
