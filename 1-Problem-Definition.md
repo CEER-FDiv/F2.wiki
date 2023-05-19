@@ -1,4 +1,4 @@
-Need statement:
+### Need statement:
 
 Toy company is in need of an innovation toy for children to be made, which involves launching mechanism and also is safe for them to play with it. So on the base of given need statement we are here to make target hitter toy for children's for the age group of 4 to 10 years.  
 
@@ -62,7 +62,7 @@ Design a semi-automatic launching toy ,which is able to move and hit the target 
 
 PROBLEM DEFINATION VERSION 1.2-
 
-Design a semi-automatic launching toy which is able to move and hit. the target our commands , it should be portable and user friendly.machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width. should be able to launch and hit the target atleast 6 times. and budget to build the toy should not exceed Rs4000. and it should work for 2hrs continuously.  
+Design a semi-automatic launching toy which is able to move and hit the target on our commands , it should be portable and user friendly.Machine must not exceed the size of 2 feet in length,1 feet in height and 1 feet in width, should be able to launch and hit the target atleast 6 times. And budget to build the toy should not exceed Rs4000, and it should work for 2hrs continuously.  
 
 
 
@@ -79,6 +79,6 @@ Design a semi-automatic launching toy which is able to move and hit. the target 
 |6    |Speed of movement|
 
 ### PROBLEM DEFINATION VERSION 1.3-
-Design a semi-automatic launching toy, which is able to move and hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 6 times ,budget to build should not exceed Rs/- 4000 and it should work for 3hours continuously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
+Design a semi-automatic launching toy, which is able to move and hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 6 times ,budget to build should not exceed Rs 4000/- and it should work for 3hours continuously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
 
 
