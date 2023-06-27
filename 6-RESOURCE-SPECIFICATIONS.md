@@ -6,4 +6,11 @@
 |Bluetooth HC-05|1|7g|
 |BO motor|2|30g|
 |BO motor wheels|2|20g|
-|PVC pipe|2|
+|PVC pipe|2|66g|
+|Elbo|1|78g|
+|chessy|1|100g|
+|Battery|2|95g|
+|Servo motor|1|10g|
+|TT ball|3|2.7|
+|Screw|-|30g|
+|Side plate|4|9g|
