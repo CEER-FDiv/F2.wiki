@@ -20,5 +20,5 @@
 ### Total mass of machine in gram =794.1g
 ### Total mass of machine in kg=0.794kg     
 
-### Weight of machine=mass * gravity  
+#  Weight of machine=mass * gravity  
 `man`                                     
