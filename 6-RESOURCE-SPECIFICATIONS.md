@@ -20,5 +20,25 @@
 ### Total mass of machine in gram =794.1g
 ###  Total mass of machine in kg=0.794kg     
 
-###   Weight of machine=mass * gravity  
-`0.794*9.8=7.781`                                 
+
+### Load on single motor=weight /4
+           =0.794/4
+           =0.198 Kg
+
+###   Force=mass * gravity  
+           =0.198*9.8
+           =1.9404Kg ms^2 
+
+
+### Torque=Friction*F
+           =0.7*1.9404
+           =1.358Nm
+           
+
+### FOS=Torque*1.5
+       =1.358*1.5
+       =2.042
+
+
+so, The motor of 150 rpm is required .
+                     
