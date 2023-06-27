@@ -16,4 +16,4 @@
 |Side plate|4|9g|
 
 Total mass of machine =794.1g
-Total maa in kg=0.794kg                      
+Total mass * in kg=0.794kg                      
