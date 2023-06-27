@@ -1,5 +1,5 @@
 # **Motor selection**
-|Material|Qty|Mass|
+|Material|Quantity|Mass|
 |--------|---|----|
 |Ardiuno mega 2560|1|37g|
 |Motor driver L298|2|33g|
