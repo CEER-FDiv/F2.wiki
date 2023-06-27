@@ -14,3 +14,4 @@
 |TT ball|3|2.7|
 |Screw|-|30g|
 |Side plate|4|9g|
+|Total mass|794.1|
