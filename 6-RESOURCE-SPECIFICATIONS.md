@@ -14,4 +14,6 @@
 |TT ball|3|2.7|
 |Screw|-|30g|
 |Side plate|4|9g|
-|Total mass|794.1|
+
+Total mass of machine =794.1g
+Total maa in kg=0.794kg                      
