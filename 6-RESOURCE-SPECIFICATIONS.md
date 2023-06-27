@@ -17,8 +17,8 @@
 |Screw|-|30g|
 |Side plate|4|9g|
 
-# Total mass of machine in gram =794.1g
-# Total mass of machine in kg=0.794kg     
+### Total mass of machine in gram =794.1g
+###  Total mass of machine in kg=0.794kg     
 
-#  Weight of machine=mass * gravity  
-`man`                                     
+###   Weight of machine=mass * gravity  
+`0.794*9.8=7.781`                                 
