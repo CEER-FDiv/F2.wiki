@@ -1,4 +1,4 @@
-# **Motor selection**
+# **6.1 Motor selection**
 |Material|Quantity|Mass|
 |--------|---|----|
 |Ardiuno mega 2560|1|37g|
