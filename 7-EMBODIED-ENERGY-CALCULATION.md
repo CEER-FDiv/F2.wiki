@@ -11,17 +11,17 @@
 ## For DC motor :- 
 | components | voltage | current | qty | total current | 
 |------------|---------|---------|-----|---------------|
-| DC motor | 7.4v | 300mA | 1 | 2000mA | 
-| Bluetooth | 12v | 100mA | 1 | 100mA | 
-| Total current |||| 400 mA |
+| DC motor | 7.4v | 2000mA | 2 | 4000mA | 
+| Bluetooth | 3.6v | 40mA | 1 | 40mA | 
+| Total current |||| 4040 mA |
 
-### Total current with FOS = 400 x 1.5 = 0.6 A
+### Total current with FOS = 4040 x 1.5 = 6.06 A
 ### We require 12v @ 1A adapter
 __________________________________________________________
 ## For ardino :- 
 | components | voltage | current | qty | total current | 
 |------------|---------|---------|-----|---------------|
-| UNO ardion | 12v | 400mA | 1 | 400mA |
+| UNO ardion | 4v | 400mA | 1 | 400mA |
 ### Total current with FOS = 400 x 1.5 = 0.6 A
 ### We require 12v @ 1A adapter.
  
