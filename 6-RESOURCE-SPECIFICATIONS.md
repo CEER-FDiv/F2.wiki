@@ -18,7 +18,7 @@
 |Side plate|4|9g|
 |DC motor|4|300|
 |Wheels|4|20|
-|   Total|=|800g|
+|   Total|=|2000g|
 ### Total mass of machine in gram =2000g
 ###  Total mass of machine in kg=2kg     
 
@@ -27,19 +27,19 @@
            =2000/4
            =0.5 Kg
 
-###   Force=mass * gravity  
-           =0.5*9.8
+###   Force=mass * friction  
+           =0.5*0.7
            =0.35 Kg-cm 
 
 
-### Torque=Friction*F
-           =0.7*0.35
-           =1.22 Ncm
+### Torque=Force*Radius
+           =0.35*3.5
+           =1.22 N-cm
            
 
-### Torque with FOS
+### Torque with FOS=Torque*FOS
        =1.22*1.5
-       =1.83 kgcm
+       =1.83 kg-cm
 
 
 so, The motor of 150 rpm is required .
