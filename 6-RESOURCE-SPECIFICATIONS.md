@@ -13,11 +13,11 @@
 |chessy|1|100g|
 |Battery|2|95g|
 |Servo motor|1|10g|
-|TT ball|3|2.7|
+|TT ball|3|2.7g|
 |Screw|-|30g|
 |Side plate|4|9g|
-|DC motor|4|300|
-|Wheels|4|20|
+|DC motor|4|300g|
+|Wheels|4|20g|
 |   Total|=|2000g|
 ### Total mass of machine in gram =2000g
 ###  Total mass of machine in kg=2kg     
