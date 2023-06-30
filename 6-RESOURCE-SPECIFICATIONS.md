@@ -1,7 +1,7 @@
 
 ***
 # **6.1 Motor selection**
-|Material|Quantity|Mass|
+|MATERIAL|QUANTITY|MASS|
 |--------|---|----|
 |Ardiuno mega 2560|1|37g|
 |Motor driver L298|2|33g|
@@ -18,7 +18,7 @@
 |Side plate|4|9g|
 |DC motor|4|300g|
 |Wheels|4|20g|
-|   Total|=|2000g|
+|   TOTAL|=|2000g|
 ### Total mass of machine in gram =2000g
 ###  Total mass of machine in kg=2kg     
 
