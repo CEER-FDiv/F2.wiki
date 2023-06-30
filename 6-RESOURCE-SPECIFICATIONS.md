@@ -18,7 +18,7 @@
 |Side plate|4|9g|
 |DC motor|4|300|
 |Wheels|4|20|
-
+|   Total|=|800g|
 ### Total mass of machine in gram =2000g
 ###  Total mass of machine in kg=2kg     
 
