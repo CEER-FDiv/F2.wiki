@@ -1,5 +1,5 @@
 ## Pugh chart:
-| Design objectives | Weights | Abrams Tank (Concept 1) | Breamstone (concept 2) | Destroyer (Concept 3) | Catapult (Concept 4) |
+| Design objectives | Weights | Abrams Tank (Concept 1) | Brimstone (concept 2) | Destroyer (Concept 3) | Catapult (Concept 4) |
 |-------------------|---------|----------|----------|----------|----------|
 |  Athetics | 4 | - | datum | + | ++ |
 | cost | 3 | 0 |datum| 0 | + |
